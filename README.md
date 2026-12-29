@@ -2,27 +2,39 @@
 
 [![hexlet-check](https://github.com/lesyaarte-stack/qa-engineer-project-85/actions/workflows/hexlet-check.yml/badge.svg)](https://github.com/lesyaarte-stack/qa-engineer-project-85/actions)
 
-Протестируйте проект, который уже работает в продакшене
+Проект по тестированию работающего веб-сервиса в продакшене.
 
-Учебный проект Хекслета: https://ru.hexlet.io/programs/qa-engineer
-Как это должно работать: https://codebattle.hexlet.io/
+Учебный проект Хекслета: https://ru.hexlet.io/programs/qa-engineer  
+Тестируемый сервис: https://codebattle.hexlet.io/
+
+## О проекте
+
+**Codebattle** — игра Хекслета с открытым исходным кодом, в которой два программиста одновременно решают одну задачу на разных языках программирования. Побеждает тот, кто выполнил задачу быстрее.
+
+В рамках проекта проводится тестирование сервиса Codebattle: анализ требований, составление тест-кейсов, проведение тестирования, оформление баг-репортов и регрессионное тестирование.
+
+## Содержимое репозитория
+
+- `requirements.yml` — требования к тестируемому сервису
+- `test-cases.yml` — тест-кейсы
+- `testing-report.yml` — отчёт о прогоне тест-кейсов
+- `bugreports.yml` — баг-репорты
+- `issues.yml` — ссылки на issues в публичном репозитории проекта
 
 ## Стек
 
-- Разное
+- YAML
+- GitHub Actions
+- DevTools
 
 ## Установка
-
-<!-- Опишите установку: клонирование, зависимости, переменные окружения -->
 
 ```bash
 git clone https://github.com/lesyaarte-stack/qa-engineer-project-85.git
 cd qa-engineer-project-85
-```
-
 ## Использование
 
-<!-- Добавьте примеры запуска и запись asciinema — именно это смотрит работодатель -->
+Файлы проекта предназначены для проверки качества тестируемого сервиса Codebattle.
 
 ---
 
