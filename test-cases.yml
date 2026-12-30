@@ -1,0 +1,206 @@
+---
+- summary: |
+    Вход на сайт через GitHub
+  requirement: |
+    Пользователь может войти через GitHub
+  prerequisites: |
+    Открыта главная страница сайта
+  test-data: |
+    Аккаунт GitHub
+  steps:
+    - Нажать «Sign in»
+    - Войти через GitHub
+  expected-result: |
+    Пользователь вошёл, открылось лобби
+
+- summary: |
+    Создание игры против бота
+  requirement: |
+    Пользователь может создать игру против бота
+  prerequisites: |
+    Пользователь вошёл на сайт
+  test-data: |
+    Соперник: бот
+  steps:
+    - Нажать «Create battle»
+    - Выбрать «Bot»
+    - Нажать «Create battle»
+  expected-result: |
+    Открылась игра с ботом
+
+- summary: |
+    Создание игры с другом
+  requirement: |
+    Пользователь может создать игру с другом
+  prerequisites: |
+    Пользователь вошёл на сайт
+  test-data: |
+    Соперник: друг
+  steps:
+    - Нажать «Create battle»
+    - Выбрать «With a friend»
+    - Нажать «Create battle»
+  expected-result: |
+    Появилась ссылка для друга
+
+- summary: |
+    Выбор сложности игры
+  requirement: |
+    Пользователь может выбрать сложность
+  prerequisites: |
+    Открыто окно «Create battle»
+  test-data: |
+    Сложность: Easy
+  steps:
+    - Выбрать «Easy»
+    - Нажать «Create battle»
+  expected-result: |
+    Игра создалась с уровнем Easy
+
+- summary: |
+    Выбор задачи
+  requirement: |
+    Пользователь может выбрать задачу
+  prerequisites: |
+    Открыто окно «Create battle»
+  test-data: |
+    Задача: pie_slice
+  steps:
+    - Выбрать задачу pie_slice
+    - Нажать «Create battle»
+  expected-result: |
+    Игра создалась с задачей pie_slice
+
+- summary: |
+    Написание кода и запуск тестов
+  requirement: |
+    Пользователь может писать код и запускать тесты
+  prerequisites: |
+    Открыта игра
+  test-data: |
+    Не нужны
+  steps:
+    - Написать код в редакторе
+    - Нажать «Run»
+  expected-result: |
+    Тесты запустились, все зелёные
+
+- summary: |
+    Видно код соперника
+  requirement: |
+    Игроки видят код друг друга
+  prerequisites: |
+    Открыта игра
+  test-data: |
+    Не нужны
+  steps:
+    - Посмотреть на панель соперника
+  expected-result: |
+    Виден код соперника в реальном времени
+
+- summary: |
+    Чат во время игры
+  requirement: |
+    Пользователь может общаться в чате
+  prerequisites: |
+    Открыта игра
+  test-data: |
+    Сообщение: Hello
+  steps:
+    - Написать сообщение в чат
+    - Отправить
+  expected-result: |
+    Сообщение видно в чате
+
+- summary: |
+    Очки и рейтинг после игры
+  requirement: |
+    Пользователь получает очки и рейтинг
+  prerequisites: |
+    Игра закончена
+  test-data: |
+    Не нужны
+  steps:
+    - Открыть профиль
+  expected-result: |
+    Очки и рейтинг обновились
+
+- summary: |
+    История игр
+  requirement: |
+    Завершённая игра сохраняется в истории
+  prerequisites: |
+    Есть завершённая игра
+  test-data: |
+    Не нужны
+  steps:
+    - Открыть History
+  expected-result: |
+    В истории видна завершённая игра
+
+- summary: |
+    Переключение языка
+  requirement: |
+    Можно переключить язык интерфейса
+  prerequisites: |
+    Открыта любая страница
+  test-data: |
+    Не нужны
+  steps:
+    - Нажать на переключатель языка
+    - Выбрать язык
+  expected-result: |
+    Интерфейс перевёлся на выбранный язык
+
+- summary: |
+    Просмотр чужой игры
+  requirement: |
+    Можно смотреть за игрой других
+  prerequisites: |
+    Пользователь вошёл
+  test-data: |
+    Не нужны
+  steps:
+    - Открыть лобби
+    - Нажать на чужую игру
+  expected-result: |
+    Открылась игра другого пользователя
+
+- summary: |
+    Сохранение при F5
+  requirement: |
+    Прогресс не теряется при обновлении страницы
+  prerequisites: |
+    Открыта игра, код написан
+  test-data: |
+    Не нужны
+  steps:
+    - Нажать F5
+  expected-result: |
+    Код и прогресс сохранились
+
+- summary: |
+    Определение победителя
+  requirement: |
+    Система правильно определяет победителя
+  prerequisites: |
+    Игра запущена
+  test-data: |
+    Не нужны
+  steps:
+    - Решить задачу первым
+  expected-result: |
+    Победитель — тот, кто решил первым
+
+- summary: |
+    Работа на телефоне
+  requirement: |
+    Сайт удобен на мобильном
+  prerequisites: |
+    Открыта главная страница
+  test-data: |
+    Не нужны
+  steps:
+    - Открыть сайт на телефоне (или сузить окно)
+  expected-result: |
+    Всё видно, ничего не обрезано
